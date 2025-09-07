@@ -1,1 +1,1 @@
-# i added sign in using google auth
+# i added sign in using google auth and github login
