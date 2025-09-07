@@ -5,9 +5,6 @@ add facebook login
 
 this is new commit 1 
 
-<<<<<<< HEAD
 ahsajhs
-=======
 
 this is commit from branch second_nranch
->>>>>>> second_branch
